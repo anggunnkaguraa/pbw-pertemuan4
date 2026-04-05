@@ -1,0 +1,55 @@
+/* Background + posisi tengah */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card utama */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 320px;
+}
+
+/* Input angka */
+input {
+    width: 40%;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Container tombol */
+.buttons {
+    margin-top: 15px;
+}
+
+/* Tombol operasi */
+button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+}
+
+/* Efek hover */
+button:hover {
+    background: #5a67d8;
+}
+
+/* Hasil */
+#hasil {
+    margin-top: 20px;
+    font-weight: bold;
+}

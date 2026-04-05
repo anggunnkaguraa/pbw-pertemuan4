@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkulator</title>
+
+    <!-- Hubungkan CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Kalkulator</h2>
+
+    <!-- Input angka -->
+    <input type="number" id="angka1" placeholder="Angka 1">
+    <input type="number" id="angka2" placeholder="Angka 2">
+
+    <!-- Tombol operasi -->
+    <div class="buttons">
+        <button onclick="hitung('+')">+</button>
+        <button onclick="hitung('-')">-</button>
+        <button onclick="hitung('*')">*</button>
+        <button onclick="hitung('/')">/</button>
+        <button onclick="hitung('%')">%</button>
+    </div>
+
+    <!-- Tempat hasil -->
+    <div id="hasil"></div>
+</div>
+
+<!-- Hubungkan JS -->
+<script src="script.js"></script>
+</body>
+</html>
